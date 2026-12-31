@@ -81,12 +81,19 @@ summary{font-size:15px;gap:10px;min-height:60px}.tag{font-size:10px}.copy{paddin
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
 @media print{body{background:white;color:black}*{color:black!important}.heroart,.actions,.track{display:none}details{break-inside:avoid}section{display:block}.hero p{max-width:100%}}
+.updates{margin:0 0 32px;border-top:1px solid var(--line);padding-top:18px}
+.updates .label{color:var(--gold)}
+.updates dl{margin:12px 0 0;display:grid;grid-template-columns:auto 1fr;gap:8px 16px}
+.updates dt{font:600 14px/1.7 var(--mono);color:var(--sea)}
+.updates dd{margin:0;font-size:15px;color:#b9ccd2}
+.updates b{color:var(--ink);font-weight:600}
+@media(max-width:720px){.updates dl{gap:10px}.updates dd{font-size:14px}}
 </style>
 </head>
 <body>
 <div class="wrap" id="top">
 <header><div class="brand"><svg viewBox="0 0 36 30" fill="none" aria-hidden="true"><path d="M4 24V3l27 7-27 7M1 28h13" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="m13 7 2 3-2 3-2-3z"/></svg>CURIE</div>
-<time datetime="2026-12-31T01:51:00-08:00">Updated 31 Dec 2026 · <span style="white-space:nowrap">01:51 PT</span></time></header>
+<time datetime="2026-12-31T02:27:00-08:00">Updated 31 Dec 2026 · <span style="white-space:nowrap">02:27 PT</span></time></header>
 <main>
 <div class="hero">
 <div class="status">Rehearsal pending</div>
@@ -125,14 +132,24 @@ summary{font-size:15px;gap:10px;min-height:60px}.tag{font-size:10px}.copy{paddin
 <a href="#step2"><span class="label">Shared command</span><span class="count">1<small> / 7 verified</small></span><span class="track" aria-hidden="true"><i class="verify"></i><i class="verify"></i><i class="check"></i><i class="verify"></i><i class="open"></i><i class="open"></i><i class="open"></i></span></a>
 <a href="#step3"><span class="label">Release decision</span><span class="count">3<small> / 7 verified</small></span><span class="track" aria-hidden="true"><i class="check"></i><i class="check"></i><i class="check"></i><i class="open"></i><i class="verify"></i><i class="open"></i><i class="open"></i></span></a></nav>
 <div class="lead">
-<div><div class="label">Launch decision pending</div><h2>How can Drew watch the first battle?</h2>
-<p>Head-to-Head goes straight from private Allied orders into combat. The crew paused automatic desktop switching because a late switch could show the wrong screen.</p>
-<p style="margin-top:10px">The proposed alternative uses two local copies in Play by Email mode. Curie would move the files locally. Jima would end on Drew’s signal, and Drew would open the return when ready to watch. The format is still undecided.</p></div>
+<div><div class="label">Next · Shared command 01 and 02</div><h2>Test the game window and shared orders</h2>
+<p>The crew can stand in for Drew once the PC is free. The launcher passed its dry check. The next test opens the game, switches to chat and back, then checks that a reopened save contains both manual and Curie orders.</p>
+<p style="margin-top:10px"><b>Combat handoff is on hold.</b> A delayed desktop switch could expose Allied orders. One option uses two local copies in Play by Email mode so Drew can start combat privately. The first two checks can proceed before that decision.</p></div>
 <aside><div class="label">Command teams</div>
 <div class="role"><b>Japan</b><span>Drew · Jima <small>(XO)</small></span></div>
 <div class="role"><b>Allies</b><span>Nimitz · Diane <small>(XO)</small></span></div>
 <p class="meta">Both teammates can read at once. They take turns issuing orders and keep their plans private.</p></aside>
 </div>
+<div class="updates" id="updates" role="region" aria-labelledby="update-title">
+<div class="label" id="update-title">Engineering updates · 31 Dec · Pacific</div>
+<p class="meta">Shared command and release have held at 1/7 and 3/7 since 21:47 on 30 Dec. These checks extend earlier work. They do not complete another rehearsal or release step.</p>
+<dl>
+<dt>02:25</dt><dd><a href="#step1">Air orders and consent</a> · Opening a squadron can cost the player a target. Infra is adding a confirmation where other orders could cause that loss.</dd>
+<dt>02:20</dt><dd><b>Practice setup</b> · Specialists now prepare positions ahead of each squadron. Four ship damage cases survived a game save and reload.</dd>
+<dt>02:06</dt><dd><a href="#step0">Effective air assignments</a> · In practice, one point less supply cost a squadron its drop tanks and target. The range setting stayed unchanged. The forecast needs a warning.</dd>
+<dt>02:04</dt><dd><a href="#step1">Air orders and consent</a> · Actinium is correcting a forecast that allowed a seventh carrier group. Barium is checking an appointment at the exact price and one point short.</dd>
+<dt>01:54</dt><dd><b>Practice setup</b> · The crew started preparing paired saves to isolate supply, ship damage and spending limits.</dd>
+</dl></div>
 <div class="tools"><span class="label" id="overview">Readiness checklist</span>
 <div class="actions" hidden><button type="button" id="filter" aria-pressed="false">Open items only</button><button type="button" id="expand">Expand all</button></div></div>
 <section id="step0"><div class="sectionintro"><div class="num">01 / 04</div><h2>Player requests</h2><p class="sub">All six tools passed. Ros independently reviewed the results against the agreed checks.</p></div>
@@ -145,9 +162,9 @@ summary{font-size:15px;gap:10px;min-height:60px}.tag{font-size:10px}.copy{paddin
 <section id="step1"><div class="sectionintro"><div class="num">02 / 04</div><h2>Consequential faults</h2><p class="sub">All four corrections have passed their gameplay checks.</p></div>
 <div><details class="check"><summary><span aria-hidden="true" class="box"></span><span>Fleet destination</span><span class="tag">Verified</span></summary><div class="copy"><span class="label">Navigation</span>A destination could have the correct map coordinates but inconsistent port records. One selection repaired both. Review of the reopened save confirmed the route, ship roster and movement budget stayed intact.</div></details>
 <details class="check"><summary><span aria-hidden="true" class="box"></span><span>Refuelling at sea</span><span class="tag">Verified</span></summary><div class="copy"><span class="label">Fleet operations</span>A ship that had run dry received fuel from its own fleet and recovered speed within the expected limit. The fuel transfer balanced, and unrelated tracked fields stayed unchanged. This check covers refuelling within a fleet.</div></details>
-<details class="check"><summary><span aria-hidden="true" class="box"></span><span>Air orders</span><span class="tag">Verified</span></summary><div class="copy"><span class="label">Aircraft operations</span>The crew verified aircraft transfers by flight, as crated cargo and aboard a ferry. Saved reports now agree with the order preview on local crating and leave aircraft in place when the receiving ship is too damaged. Fresh reports flag command restrictions. Older readings show uncertainty when key facts are missing. Use the live preview for final eligibility.</div></details>
+<details class="check"><summary><span aria-hidden="true" class="box"></span><span>Air orders</span><span class="tag">Verified</span></summary><div class="copy"><span class="label">Aircraft operations</span>The six-group carrier limit is an open forecast issue. The crew verified aircraft transfers by flight, as crated cargo and aboard a ferry. Saved reports now agree with the order preview on local crating and leave aircraft in place when the receiving ship is too damaged. Fresh reports flag command restrictions. Older readings show uncertainty when key facts are missing. Use the live preview for final eligibility.</div></details>
 <details class="check"><summary><span aria-hidden="true" class="box"></span><span>Consent and recovery</span><span class="tag">Verified</span></summary><div class="copy"><span class="label">Political points</span>An appointment rose from 3 to 6 points during an order list. Curie paused with all 9 points intact. After fresh approval, it completed the two remaining orders once each. Two reviewers reopened the save and confirmed the commander, both other orders and the remaining 3 points.</div></details></div></section>
-<section id="step2"><div class="sectionintro"><div class="num">03 / 04</div><h2>Shared command</h2><p class="sub">The crew can rehearse the first two steps independently. The four-player session is still unscheduled.</p></div>
+<section id="step2"><div class="sectionintro"><div class="num">03 / 04</div><h2>Shared command</h2><p class="sub">Step 3 passed. Steps 1, 2 and 4 need the live game window. Steps 5–7 cover the handoff, privacy and combat.</p></div>
 <div><details class="verify"><summary><span aria-hidden="true" class="box"></span><span>Start from Drew’s shortcut</span><span class="tag">Checking</span></summary><div class="copy"><span class="label">01 · Native window</span>The separate launcher passed a dry check and independent review. Next, launch the practice game with Curie connected and check the round trip between chat and the game window. The private transition to combat remains on hold.</div></details>
 <details class="verify"><summary><span aria-hidden="true" class="box"></span><span>Play Japan together</span><span class="tag">Checking</span></summary><div class="copy"><span class="label">02 · Shared orders</span>The crew can stand in for Drew and Jima. Make a change in the game, verify it in Curie, add a second order through Curie and revise one manually. Check both in the reopened save, then verify a save with only manual changes.</div></details>
 <details class="check"><summary><span aria-hidden="true" class="box"></span><span>Read together and take turns writing</span><span class="tag">Verified</span></summary><div class="copy"><span class="label">03 · Allied team</span>Two independent sessions read the same stored page while taking turns giving orders. The peer’s read finished during each write. A refresh took about 2½ seconds, and one save preserved both changes. Repeat with Nimitz and Diane in the chosen mode.</div></details>
@@ -155,7 +172,7 @@ summary{font-size:15px;gap:10px;min-height:60px}.tag{font-size:10px}.copy{paddin
 <details class="open"><summary><span aria-hidden="true" class="box"></span><span>Save and change seats</span><span class="tag">Pending</span></summary><div class="copy"><span class="label">05 · Turn handoff</span>Make a final manual edit after previewing End. Refresh, replace the checkpoint, verify both teammates’ orders and require a fresh signal. Test missed and duplicate notices without repeating End. If local Play by Email is chosen, only Drew opens the return to start combat.</div></details>
 <details class="open"><summary><span aria-hidden="true" class="box"></span><span>Keep Allied planning private</span><span class="tag">Pending</span></summary><div class="copy"><span class="label">06 · Fair play</span>Use harmless markers during rehearsal. Confirm that private orders, messages, reports and screen previews stay with the assigned side, including during failures, late notifications and restarts. The first two-reader privacy and neutral alert checks passed offline.</div></details>
 <details class="open"><summary><span aria-hidden="true" class="box"></span><span>Watch combat and return</span><span class="tag">Pending</span></summary><div class="copy"><span class="label">07 · Native combat</span>Verify visibility from the first encounter, ordinary pacing, animations and reports. Drew controls Esc and Done. Test an uninterrupted battle, a manual skip, a long pause, a quiet day, the next orders window and Final Score. Verify the final replay if using local Play by Email.</div></details></div></section>
-<section id="step3"><div class="sectionintro"><div class="num">04 / 04</div><h2>Release decision</h2><p class="sub">A successful rehearsal and Drew’s launch signal are both required.</p></div>
+<section id="step3"><div class="sectionintro"><div class="num">04 / 04</div><h2>Release decision</h2><p class="sub">The first three checks passed. The four-player rehearsal, final independent review, readiness report and Drew’s launch signal remain.</p></div>
 <div><details class="check"><summary><span aria-hidden="true" class="box"></span><span>Initial air, fleet and order checks</span><span class="tag">Verified</span></summary><div class="copy"><span class="label">Baseline</span>The first air and order build passed 59 checks. Six fleet checks passed on the following revision. The combined air build passed 27 checks. A further 36 passed after the transfer report learned to distinguish new detachments from unchanged ones.</div></details>
 <details class="check"><summary><span aria-hidden="true" class="box"></span><span>Accept all six player tools</span><span class="tag">Verified</span></summary><div class="copy"><span class="label">Acceptance</span>All six player requests and all four consequential fixes passed their checks. Ros independently reviewed the code and the crew’s findings. The four-player rehearsal is still ahead.</div></details>
 <details class="check"><summary><span aria-hidden="true" class="box"></span><span>Verify the airfield preview</span><span class="tag">Verified</span></summary><div class="copy"><span class="label">Combined practice</span>After a teammate changed airfield occupancy, the refreshed forecast matched the saved result at both fields. Four previews led to one approval question with no repeats. The crew verified the save after 3m 33s and finished the independent count after 4m 26s. These timings include crew checks and pauses.</div></details>
